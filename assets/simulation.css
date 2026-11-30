@@ -1,0 +1,24 @@
+.simulation-panel select {
+  padding: 5px 7px;
+  margin-left: 6px;
+  border: 1px solid #46635e;
+  border-radius: 5px;
+  background: #173b43;
+  color: #e1e9d9;
+}
+.simulation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.simulation-panel button:disabled { opacity: .5; cursor: default; }
+#simulation-status { color: #afc8bb; margin-bottom: 5px; }
+#simulation-panel {
+  left: 26px;
+  right: auto;
+  bottom: auto;
+  width: min(382px, calc(100% - 52px));
+  max-height: calc(100% - 180px);
+  box-sizing: border-box;
+}

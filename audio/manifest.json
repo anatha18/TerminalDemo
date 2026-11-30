@@ -1,0 +1,133 @@
+{
+  "sources": [
+    {
+      "file": "fish-splashing.mp3",
+      "sha256": "553ec2b575c0e810fa7d8d7234a6140a7329019a92ddd2cf29fe4d94c132145c",
+      "provenance": "user upload 2026-11-14",
+      "license": "Source author/link/license not supplied; pending, no CC0 claim."
+    },
+    {
+      "file": "fishing-reel-heavy.mp3",
+      "sha256": "b9e2d6fd661f695a9535c3309da5ca7fe3dba289a01985173b85bda8d223354f",
+      "provenance": "user upload 2026-11-14",
+      "license": "Source author/link/license not supplied; pending, no CC0 claim."
+    },
+    {
+      "file": "fishing-reel-slow--fishing-line.mp3",
+      "sha256": "40f964a627aa3a8f456bb70c09c060ab9c6b60ec272461cb0e1494a2b14792be",
+      "provenance": "user upload 2026-11-14",
+      "license": "Source author/link/license not supplied; pending, no CC0 claim."
+    },
+    {
+      "file": "fishingreel_throw.wav",
+      "sha256": "e708688609f0196c41486117e80112a0943a9b7294b9fa2f070c2a41fb511e24",
+      "provenance": "user upload 2026-11-14",
+      "license": "Source author/link/license not supplied; pending, no CC0 claim."
+    },
+    {
+      "file": "walking-on-grass.mp3",
+      "sha256": "a97e61c81571d55da491284d0a3bc885b97fbddc7515745f3ac0ae62fed413e3",
+      "provenance": "user upload 2026-11-14",
+      "license": "Source author/link/license not supplied; pending, no CC0 claim."
+    },
+    {
+      "file": "walking-on-wood.mp3",
+      "sha256": "352d15f3fdc68d5e74ad4a0345f3233ae4d4268213212ac16511e01987590cbc",
+      "provenance": "user upload 2026-11-14",
+      "license": "Source author/link/license not supplied; pending, no CC0 claim."
+    }
+  ],
+  "clips": [
+    {
+      "id": "grass-1",
+      "file": "grass-1.mp3",
+      "source": "walking-on-grass.mp3",
+      "sourceStart": 0.23,
+      "duration": 0.3,
+      "processingGain": 2.8,
+      "sha256": "b0b78902f15fc9281add1e8d516ee64376145496fbdd2a3085237c01620cfd91"
+    },
+    {
+      "id": "grass-2",
+      "file": "grass-2.mp3",
+      "source": "walking-on-grass.mp3",
+      "sourceStart": 0.75,
+      "duration": 0.3,
+      "processingGain": 2.8,
+      "sha256": "a04111fe013ece2819ed321fd1c2645f9a2777d04b9acf975328742672ad0809"
+    },
+    {
+      "id": "wood-1",
+      "file": "wood-1.mp3",
+      "source": "walking-on-wood.mp3",
+      "sourceStart": 0.04,
+      "duration": 0.32,
+      "processingGain": 0.65,
+      "sha256": "8ba34dd0c2aed4128651497059d9b429b03736fe00d7f84db673bdb1323417f2"
+    },
+    {
+      "id": "wood-2",
+      "file": "wood-2.mp3",
+      "source": "walking-on-wood.mp3",
+      "sourceStart": 0.56,
+      "duration": 0.32,
+      "processingGain": 0.65,
+      "sha256": "cbc66981de8a55a403c53bc9d7540a973258a37adeb0058b525945fbaa06a574"
+    },
+    {
+      "id": "wood-3",
+      "file": "wood-3.mp3",
+      "source": "walking-on-wood.mp3",
+      "sourceStart": 1.05,
+      "duration": 0.32,
+      "processingGain": 0.65,
+      "sha256": "c20c7a090bed035f805b926921e4f798efa3b6e7e90142637e557c235d55d4b9"
+    },
+    {
+      "id": "cast",
+      "file": "cast.mp3",
+      "source": "fishingreel_throw.wav",
+      "sourceStart": 0.02,
+      "duration": 0.7,
+      "processingGain": 1.2,
+      "sha256": "c48c94e7109ba5dd7e923993228b8ad0b30bf7ed62ab726c3580915dad2e08aa"
+    },
+    {
+      "id": "pull-normal",
+      "file": "pull-normal.mp3",
+      "source": "fishing-reel-slow--fishing-line.mp3",
+      "sourceStart": 4.0,
+      "duration": 1.35,
+      "processingGain": 0.85,
+      "sha256": "450f7583ee04307b72d4307092c0afb1cbcf6bdf702afe6860efd624963e83f1"
+    },
+    {
+      "id": "pull-heavy",
+      "file": "pull-heavy.mp3",
+      "source": "fishing-reel-heavy.mp3",
+      "sourceStart": 15.0,
+      "duration": 1.65,
+      "processingGain": 0.8,
+      "sha256": "9f56559cc7bda3904f228e073b3b4878891432723ab09f6dbe83cadf6670bcad"
+    },
+    {
+      "id": "splash",
+      "file": "splash.mp3",
+      "source": "fish-splashing.mp3",
+      "sourceStart": 0,
+      "duration": 1.85,
+      "processingGain": 0.9,
+      "sha256": "dda128706fa60369acbc932877e6ec683f6b91f943f47c5c010ec63bfef3b534"
+    },
+    {
+      "id": "neutral",
+      "file": "neutral.mp3",
+      "source": "fishing-reel-slow--fishing-line.mp3",
+      "sourceStart": 4.0,
+      "duration": 0.7,
+      "processingGain": 0.55,
+      "sha256": "bfd04e4d329e2c5fd3edb6c53e337af7b2ec6535436d7cab6c34ae340e520a8b"
+    }
+  ],
+  "processing": "Trim, mono44100Hz, gain balance, short fades and0.9peak limiter; original bytes archived unchanged."
+}

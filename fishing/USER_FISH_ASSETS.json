@@ -1,0 +1,32 @@
+[
+  {
+    "file": "red_steenbras.png",
+    "sha256": "8907d0464edae9056b05b78ebf1a21f7e657d1f14ffb09c576296b9ee0ec4d3d",
+    "dimensions": [
+      128,
+      64
+    ],
+    "source": "user upload 2026-11-14",
+    "status": "user supplied, unchanged PNG; source license not provided; no AI editing"
+  },
+  {
+    "file": "hd_bluefin.png",
+    "sha256": "ada10157a3fd75a271d435bd294e2bfb19f4eb5b43670818c70f7184beb584ec",
+    "dimensions": [
+      128,
+      64
+    ],
+    "source": "user upload 2026-11-14",
+    "status": "user supplied, unchanged PNG; source license not provided; no AI editing"
+  },
+  {
+    "file": "hd_salmon.png",
+    "sha256": "1f61d1f4849be2200f446d1fd216a27890511af863892b665fbd51bf39bc7227",
+    "dimensions": [
+      128,
+      64
+    ],
+    "source": "user upload 2026-11-14",
+    "status": "user supplied, unchanged PNG; source license not provided; no AI editing"
+  }
+]

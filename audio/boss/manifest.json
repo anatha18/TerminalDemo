@@ -1,0 +1,155 @@
+{
+  "rumble": {
+    "file": "rumble.mp3",
+    "duration": 3.65,
+    "channels": 1,
+    "decodedPeakDb": -5.61,
+    "decodedRmsDb": -16.3,
+    "sha256": "3fae9648ba631ce69f4cd15b200941e587790ad87fa21344e133fd699b762c53",
+    "loop": false
+  },
+  "rise-water": {
+    "file": "rise-water.mp3",
+    "duration": 3.65,
+    "channels": 2,
+    "decodedPeakDb": -2.07,
+    "decodedRmsDb": -17.38,
+    "sha256": "34d65b97a277df0d49da177d326a6e3c391e5e239e36eabd2a729d12b967df93",
+    "loop": false
+  },
+  "pressure": {
+    "file": "pressure.mp3",
+    "duration": 2.25,
+    "channels": 2,
+    "decodedPeakDb": -3.48,
+    "decodedRmsDb": -19.66,
+    "sha256": "21887356827f859358c006466f179111151eff92ea6551662acc54c28d6c327d",
+    "loop": false
+  },
+  "lift": {
+    "file": "lift.mp3",
+    "duration": 0.95,
+    "channels": 1,
+    "decodedPeakDb": -3.45,
+    "decodedRmsDb": -20.51,
+    "sha256": "56d6fe27d76789d04ae970acd599666b6014639234ade8f5393d295898de55d5",
+    "loop": false
+  },
+  "energy-in": {
+    "file": "energy-in.mp3",
+    "duration": 2.35,
+    "channels": 1,
+    "decodedPeakDb": -3.45,
+    "decodedRmsDb": -15.75,
+    "sha256": "6e2585eaf32ff89527767e95767d3bc68edaa8d01e4f38b75b6fcb5876321433",
+    "loop": false
+  },
+  "drain-water": {
+    "file": "drain-water.mp3",
+    "duration": 2.2,
+    "channels": 2,
+    "decodedPeakDb": -3.56,
+    "decodedRmsDb": -17.53,
+    "sha256": "3e86cd6f2c57943a8d1e2563c3e52b3aeca48f9874dba9c098089de61ade27ee",
+    "loop": false
+  },
+  "sink-water": {
+    "file": "sink-water.mp3",
+    "duration": 3.1,
+    "channels": 2,
+    "decodedPeakDb": -2.63,
+    "decodedRmsDb": -14.44,
+    "sha256": "b26d45dc0523cd1e57d2bf502c82dc9655e6f07b9300f0c2a0f97b7fb5eb4e3c",
+    "loop": false
+  },
+  "settle-water": {
+    "file": "settle-water.mp3",
+    "duration": 2.6,
+    "channels": 2,
+    "decodedPeakDb": -8.94,
+    "decodedRmsDb": -23.19,
+    "sha256": "fd97636b11cbc9364c9f4dff2a137e5a83815aee1957a2574330eae787a78798",
+    "loop": false
+  },
+  "aura-scylla": {
+    "file": "aura-scylla.mp3",
+    "duration": 5.8947,
+    "channels": 1,
+    "decodedPeakDb": -9.44,
+    "decodedRmsDb": -22.21,
+    "sha256": "c7dd98f40d98406f6fc81eba385119779a82ff2995333a71efaa8430bdee6188",
+    "loop": true
+  },
+  "aura-jormungandr": {
+    "file": "aura-jormungandr.mp3",
+    "duration": 8.0333,
+    "channels": 1,
+    "decodedPeakDb": -9.45,
+    "decodedRmsDb": -21.42,
+    "sha256": "8809dd9cadcba57f5c43c73d1358a583a4db098db18d6db6ca4c1c09e4bc6963",
+    "loop": true
+  },
+  "voice-scylla-roar": {
+    "file": "voice-scylla-roar.mp3",
+    "duration": 2.85,
+    "channels": 2,
+    "decodedPeakDb": -4.47,
+    "decodedRmsDb": -18.04,
+    "sha256": "2993b758d94018cf0c01c02a108a54ed0d7297355b28343f8f157665f332715d",
+    "loop": false
+  },
+  "voice-scylla-hiss-a": {
+    "file": "voice-scylla-hiss-a.mp3",
+    "duration": 0.52,
+    "channels": 1,
+    "decodedPeakDb": -4.47,
+    "decodedRmsDb": -20.67,
+    "sha256": "016e18c558f1f4a66451eb9aeeb7c47c7c5de6fd3a78d84c8e20bd89055cca64",
+    "loop": false
+  },
+  "voice-scylla-hiss-b": {
+    "file": "voice-scylla-hiss-b.mp3",
+    "duration": 1.0,
+    "channels": 1,
+    "decodedPeakDb": -4.29,
+    "decodedRmsDb": -18.96,
+    "sha256": "4f653ca8c04fe44187ab9afd96e532de53df060f08af0e6f1071c88630b64a27",
+    "loop": false
+  },
+  "voice-scylla-exit": {
+    "file": "voice-scylla-exit.mp3",
+    "duration": 1.58,
+    "channels": 1,
+    "decodedPeakDb": -4.38,
+    "decodedRmsDb": -15.94,
+    "sha256": "aeaf50ddc672c48c36235600aeffe08a6fb60d54cd75d6be127a0f3a9c9a9efa",
+    "loop": false
+  },
+  "voice-jormungandr-roar": {
+    "file": "voice-jormungandr-roar.mp3",
+    "duration": 3.3,
+    "channels": 1,
+    "decodedPeakDb": -4.38,
+    "decodedRmsDb": -16.41,
+    "sha256": "c72bb16c8b894dccee121a8ec98e227f457448722c6e13c0df46270c857dbfa6",
+    "loop": false
+  },
+  "voice-jormungandr-idle": {
+    "file": "voice-jormungandr-idle.mp3",
+    "duration": 1.1,
+    "channels": 1,
+    "decodedPeakDb": -4.4,
+    "decodedRmsDb": -15.83,
+    "sha256": "6147001d913d0acd9910d5b4b0c42d2750ebf9509eee52eeabfd6bc260d2e72b",
+    "loop": false
+  },
+  "voice-jormungandr-exit": {
+    "file": "voice-jormungandr-exit.mp3",
+    "duration": 1.47,
+    "channels": 1,
+    "decodedPeakDb": -4.43,
+    "decodedRmsDb": -16.86,
+    "sha256": "730b931a8111589aa9c9c5dff3615402bb3b1de6dc41bc0b55d4d74eb2237ce1",
+    "loop": false
+  }
+}
